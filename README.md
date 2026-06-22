@@ -1,2 +1,1 @@
-# Simple-Interest-Calculator
-A web based Simple Interest Calculator 
+# coding-project-template
